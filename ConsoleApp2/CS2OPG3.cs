@@ -76,7 +76,7 @@ public class Class1
     }
 
 */
-    static void Main(string[] args)
+static void Main(string[] args)
     {
         bool repeat = true;
         string option;
